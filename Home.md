@@ -1,0 +1,1 @@
+Tienes problemas con tu cafetera Incapto? En Tuscafeteras.es hemos realizado un post buscando responder cualquier duda que te surja y como solucionar los problemas de la cafetera Incapto, leelo aquí: [Soluciones problema cafetera Incapto](https://tuscafeteras.es/encuentra-aqui-la-solucion-a-los-problemas-de-la-cafetera-incapto/)
